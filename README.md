@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Dave
 
-<!--
-**clintonwilliam419-hub/clintonwilliam419-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🔊 AI Voice Developer  
+- 🤖 Automation System Builder  
+- 💬 Building WhatsApp AI Customer Systems  
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Python / Node.js  
+- Speech-to-Text (STT)  
+- Text-to-Speech (TTS)  
+- OpenAI / Local AI  
+- API Integration  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Projects
+
+### 🔹 AI Voice Customer System
+- WhatsApp + OpenClaw  
+- Voice → Text → AI → Voice  
+- Real-time response  
+
+### 🔹 Voice Cloning System
+- XTTS voice cloning  
+- Multilingual (EN / CN)  
+- Audio automation  
+
+## 📫 Contact
+- clintonwilliam419@gmail.com
